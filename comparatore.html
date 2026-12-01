@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparatore conti correnti · ContoRadar</title>
+<meta name="description" content="Confronta i conti correnti in base alla tua età e a come usi il conto: costo annuo reale, interessi, affidabilità e recensioni.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0E3B2E">
+<link rel="icon" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="demo">Dati reali verificati il 1/12/2026 sui siti delle banche · verifica sempre il foglio informativo</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="assets/logo.svg" alt=""><b>Conto<i>Radar</i></b></a>
+  <nav class="nav">
+    <a class="on" href="comparatore.html">Comparatore</a>
+    <a href="guida-conto-zero-spese.html">Guide</a>
+    <a href="blog.html">Educazione finanziaria</a>
+    <a class="btn btn-sm" href="index.html#premium">Premium</a>
+    <div class="lang"><a href="/contoradar/" data-lang="it" class="on">IT</a><a href="/contoradar/en/" data-lang="en">EN</a><a href="/contoradar/fr/" data-lang="fr">FR</a></div>
+  </nav>
+</div></header>
+
+<div class="wrap"><div class="app">
+  <aside class="panel" id="filters">
+    <h2>Il tuo profilo</h2>
+    <div class="field"><label for="market">Mercato</label><select id="market"></select></div>
+    <div class="field"><label>Per chi è il conto?</label>
+      <div class="seg"><input type="radio" name="tipo" id="t1" value="privato" checked><label for="t1">Privato</label><input type="radio" name="tipo" id="t2" value="azienda"><label for="t2">Azienda</label></div>
+    </div>
+    <div class="field"><label for="eta">Età</label>
+      <select id="eta"><option value="22">18–25 anni</option><option value="30" selected>26–35 anni</option><option value="45">36–55 anni</option><option value="60">56–65 anni</option><option value="70">Over 65</option></select>
+    </div>
+    <div class="field"><label for="bon">Bonifici al mese: <span id="bonV"></span></label><input type="range" id="bon" min="0" max="30" value="4"></div>
+    <div class="field"><label for="prel">Prelievi da altre banche al mese: <span id="prelV"></span></label><input type="range" id="prel" min="0" max="15" value="2"></div>
+    <div class="field"><label for="risp">Risparmi da far rendere: <span id="rispV"></span></label><input type="range" id="risp" min="0" max="50000" step="1000" value="5000"></div>
+    <div class="field"><label>Cosa conta di più</label>
+      <div class="chips">
+        <input type="radio" name="prio" id="p1" value="costo" checked><label for="p1">Costo</label>
+        <input type="radio" name="prio" id="p2" value="interessi"><label for="p2">Interessi</label>
+        <input type="radio" name="prio" id="p3" value="digitale"><label for="p3">App</label>
+        <input type="radio" name="prio" id="p4" value="filiale"><label for="p4">Filiale</label>
+      </div>
+    </div>
+    <p class="note">Il costo annuo somma canone, bonifici, prelievi e carta. Gli interessi sono stimati al netto della ritenuta del 26%.</p>
+  </aside>
+
+  <main class="results">
+    <div class="res-head"><div><h1>I conti migliori per te</h1><p id="count"></p></div></div>
+    <div id="results"></div>
+    <p class="note">Informazioni a scopo informativo, non consulenza finanziaria. Prima di aprire un conto verifica il foglio informativo ufficiale della banca. Banche e condizioni di questa demo sono inventate.</p>
+  </main>
+</div></div>
+<div class="install" id="install"><span>Installa ContoRadar sul telefono</span><button class="btn btn-sm" id="installBtn">Installa</button></div>
+<script src="assets/data.js?v=3"></script>
+<script src="assets/data-real-it.js?v=3" onerror="void 0"></script>
+<script src="assets/app.js?v=3"></script>
+<script src="assets/pwa.js"></script>
+</body>
+</html>

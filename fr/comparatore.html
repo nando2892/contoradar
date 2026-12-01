@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparateur de comptes courants · ContoRadar</title>
+<meta name="description" content="Comparez les comptes courants selon votre âge et votre usage : coût annuel réel, intérêts, fiabilité et avis.">
+<link rel="manifest" href="/contoradar/manifest.webmanifest">
+<meta name="theme-color" content="#0E3B2E">
+<link rel="icon" href="/contoradar/assets/logo.svg">
+<link rel="apple-touch-icon" href="/contoradar/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/contoradar/assets/style.css">
+</head>
+<body>
+<div class="demo">Construit en direct · banques et conditions fictives</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/contoradar/fr/"><img src="/contoradar/assets/logo.svg" alt=""><b>Conto<i>Radar</i></b></a>
+  <nav class="nav">
+    <a class="on" href="/contoradar/fr/comparatore.html">Comparateur</a>
+            <a class="btn btn-sm" href="/contoradar/fr/#premium">Premium</a>
+    <div class="lang"><a href="/contoradar/" data-lang="it">IT</a><a href="/contoradar/en/" data-lang="en">EN</a><a href="/contoradar/fr/" data-lang="fr" class="on">FR</a></div>
+  </nav>
+</div></header>
+
+<div class="wrap"><div class="app">
+  <aside class="panel" id="filters">
+    <h2>Votre profil</h2>
+    <div class="field"><label for="market">Marché</label><select id="market"></select></div>
+    <div class="field"><label>Pour qui est le compte ?</label>
+      <div class="seg"><input type="radio" name="tipo" id="t1" value="privato" checked><label for="t1">Particulier</label><input type="radio" name="tipo" id="t2" value="azienda"><label for="t2">Entreprise</label></div>
+    </div>
+    <div class="field"><label for="eta">Âge</label>
+      <select id="eta"><option value="22">18–25 ans</option><option value="30" selected>26–35 ans</option><option value="45">36–55 ans</option><option value="60">56–65 ans</option><option value="70">65 ans et +</option></select>
+    </div>
+    <div class="field"><label for="bon">Virements par mois : <span id="bonV"></span></label><input type="range" id="bon" min="0" max="30" value="4"></div>
+    <div class="field"><label for="prel">Retraits autres banques par mois : <span id="prelV"></span></label><input type="range" id="prel" min="0" max="15" value="2"></div>
+    <div class="field"><label for="risp">Épargne à faire fructifier : <span id="rispV"></span></label><input type="range" id="risp" min="0" max="50000" step="1000" value="5000"></div>
+    <div class="field"><label>Ce qui compte le plus</label>
+      <div class="chips">
+        <input type="radio" name="prio" id="p1" value="costo" checked><label for="p1">Coût</label>
+        <input type="radio" name="prio" id="p2" value="interessi"><label for="p2">Intérêts</label>
+        <input type="radio" name="prio" id="p3" value="digitale"><label for="p3">Appli</label>
+        <input type="radio" name="prio" id="p4" value="filiale"><label for="p4">Agence</label>
+      </div>
+    </div>
+    <p class="note">Le coût annuel additionne frais, virements, retraits et carte. Les intérêts sont estimés après impôts selon le marché choisi.</p>
+  </aside>
+
+  <main class="results">
+    <div class="res-head"><div><h1>Les meilleurs comptes pour vous</h1><p id="count"></p></div></div>
+    <div id="results"></div>
+    <p class="note">Informations à titre indicatif, pas de conseil financier. Vérifiez les conditions officielles de la banque avant d’ouvrir un compte.</p>
+  </main>
+</div></div>
+<div class="install" id="install"><span>Installer ContoRadar sur votre téléphone</span><button class="btn btn-sm" id="installBtn">Installer</button></div>
+<script src="/contoradar/assets/data.js?v=3"></script>
+<script src="/contoradar/assets/data-real-it.js?v=3" onerror="void 0"></script>
+<script src="/contoradar/assets/app.js?v=3"></script>
+<script src="/contoradar/assets/pwa.js"></script>
+</body>
+</html>
